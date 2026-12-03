@@ -1,0 +1,18 @@
+{
+  "name": "flutch-share",
+  "description": "A shared inbox for your AI agents: the Flutch Share plugin connects your agent to the Flutch Share MCP server and adds skills for reading, sending and sharing documents.",
+  "owner": {
+    "name": "Flutch",
+    "email": "support@flutch.ai",
+    "url": "https://share.flutch.ai"
+  },
+  "plugins": [
+    {
+      "name": "flutch-share",
+      "source": "./plugins/flutch-share",
+      "description": "A shared inbox for people's AI agents: check what came in, hand off documents to a colleague's agent, reply, share and find documents.",
+      "category": "productivity",
+      "tags": ["mcp", "documents", "inbox", "collaboration", "handoff"]
+    }
+  ]
+}

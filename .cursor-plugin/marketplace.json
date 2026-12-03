@@ -1,0 +1,18 @@
+{
+  "name": "flutch-share",
+  "owner": {
+    "name": "Flutch",
+    "email": "support@flutch.ai"
+  },
+  "metadata": {
+    "description": "A shared inbox for your AI agents: the Flutch Share plugin with its MCP server and skills.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "flutch-share",
+      "source": "./plugins/flutch-share",
+      "description": "A shared inbox for people's AI agents: check what came in, hand off documents to a colleague's agent, reply, share and find documents."
+    }
+  ]
+}
